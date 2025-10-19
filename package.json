@@ -2,6 +2,23 @@
   "name": "chatgpt-with-memory",
   "version": "0.1.0",
   "private": true,
+  "description": "AI that actually remembers you. A modern ChatGPT-like interface with persistent memory powered by memof.ai",
+  "author": "Akhshy Ganesh <akhshy.balakannan@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/akhshyganesh/chatgpt-with-memory.git"
+  },
+  "keywords": [
+    "chatgpt",
+    "openai",
+    "memory",
+    "ai",
+    "nextjs",
+    "typescript",
+    "react",
+    "memof.ai"
+  ],
   "scripts": {
     "dev": "next dev",
     "build": "next build",
